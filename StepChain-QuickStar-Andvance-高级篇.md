@@ -3,6 +3,7 @@
 答: 
 1.1、任何业务逻辑处理抽象成1\input输入 2\ processor处理器 3\output输出.中间过程结果产生和组合成dataMiddle。
 1.2、任何业务逻辑处理使用多个processor组合执行。
+
 2、StepChain 如何并行和串行执行多个processor ?
 答: 
 串行step=pipeline.createStep();step.put(processors);//processors串行执行.
