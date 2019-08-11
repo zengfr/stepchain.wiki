@@ -9,20 +9,20 @@
 串行step=pipeline.createStep();step.put(processors);//processors串行执行.
 并行step=pipeline.createStep(4);step.put(processors);//processors同时4个并行执行.
 
-3、Stepchain 如何复用processor?
+3、Stepchain 如何创建processor?
   3.1、实现 IProcessor 接口。
   3.2、使用IProcessorBuilder：
     <I> IProcessor<I, Boolean> createProcessor(Predicate<I> predicate);
     <I> IProcessor<I, Boolean> createProcessor(Consumer<I> consumer);
     <I, O> IProcessor<I, O> createProcessor(Function<I, O> func);
 
-4、StepChain 如何复用processor?
+4、StepChain 如何复用和组合processor?
   4.1、使用IChainBuilder、IChain:
   4.2、使用IProcessorBuilder：
     <A, B, C> IProcessor<A, C> createProcessor(IProcessor<A, B> first, IProcessor<B, C> second);
     <A, B, C, D> IProcessor<A, D> createProcessor(IProcessor<A, B> processor1, IProcessor<B, C> processor2, IProcessor<C, D> processor3);
 
-5、StepChain 如何按条件复用processor?
+5、StepChain 如何按条件复用和组合processor?
 答: 
 case1、已有trueProcessor\falseProcessor2个 创建 validator 则按条件执行2则之1.
 IConditionSelectorProcessor<String, Boolean, String> p3 = pipeline.createConditionValidatorProcessor(validator, trueProcessor, falseProcessor);
