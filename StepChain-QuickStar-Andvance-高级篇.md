@@ -36,6 +36,7 @@ p1.setBranch(S key, IProcessor<I, O> processor);
 p1setDefaultBranch(S key);
 
 case4、已有processor创建 if/else if/else  逻辑，根据validator返回的结果与result对比一致则执行分支branchProcessor，如果没有返回一致的 则执行默认分支branchProcessor。
+pipeline.createConditionValidatorSelectorProcessor();
 public interface IConditionValidatorSelectorProcessor<I,O> extends IProcessor<I, O> {
    void setBranch(IProcessor<I, Boolean> validator,Boolean result,IProcessor<I, O> processor);
    void setDefaultBranch(IProcessor<I, O> processor);
