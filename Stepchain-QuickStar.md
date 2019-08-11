@@ -40,10 +40,10 @@ Maven(Use Spring Boot):
  <version>0.0.6</version>
 <dependency>
 Gradle:
-compile group: 'com.github.zengfr.project', name: 'stepchain', version: '0.0.5'
-compile group: 'com.github.zengfr.project', name: 'stepchain-spring-boot-starter', version: '0.0.5'
+compile group: 'com.github.zengfr.project', name: 'stepchain', version: '0.0.6'
+compile group: 'com.github.zengfr.project', name: 'stepchain-spring-boot-starter', version: '0.0.6'
 ``` 
-interface Pipeline ChainBuilder StepBuilder Step Chain  [javadoc api文档](https://oss.sonatype.org/service/local/repositories/releases/archive/com/github/zengfr/project/stepchain/0.0.5/stepchain-0.0.5-javadoc.jar/!/index.html)
+interface Pipeline ChainBuilder StepBuilder Step Chain  [javadoc api文档](https://oss.sonatype.org/service/local/repositories/releases/archive/com/github/zengfr/project/stepchain/0.0.6/stepchain-0.0.6-javadoc.jar/!/index.html)
 ![stepchain-uml-class](https://github.com/zengfr/stepchain/blob/master/stepchain/src/main/resources/zengfr-stepchain.png?raw=true)
 
 ```
