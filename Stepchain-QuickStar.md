@@ -19,12 +19,9 @@ Feature:
 4、支持业务流程以及子流程任意无限嵌套。
 5、支持配置中心、缓存、统一数据接口、redis、Es、日志Trace等。
 6、支持并行分支，支持条件分支if/else、switch、loop子流程.
+7、支持Processor定时调度FixedRate、FixedDelay。
 备注：只开源了通用部分(不影响使用),去除了有关框架组件包括：配置中心、缓存中心、数据接口以及业务相关DataMiddle等部分API。
-``` 
-``` 
-Update Log更新日志:
-0.0.6 add IConditionSelectorProcessor \IConditionValidatorProcessor\IConditionLoopProcessor 条件分支if/else、switch、loop子流程.
-``` 
+```  
 ``` 
 Maven Dependency:
 Maven(Not Use Spring Boot):
