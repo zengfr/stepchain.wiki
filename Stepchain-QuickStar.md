@@ -28,19 +28,19 @@ Maven(Not Use Spring Boot):
 <dependency>
  <groupId>com.github.zengfr.project</groupId>
  <artifactId>stepchain</artifactId>
- <version>0.0.6</version>
+ <version>0.0.7</version>
 <dependency>
 Maven(Use Spring Boot):
 <dependency>
  <groupId>com.github.zengfr.project</groupId>
  <artifactId>stepchain-spring-boot-starter</artifactId>
- <version>0.0.6</version>
+ <version>0.0.7</version>
 <dependency>
 Gradle:
-compile group: 'com.github.zengfr.project', name: 'stepchain', version: '0.0.6'
-compile group: 'com.github.zengfr.project', name: 'stepchain-spring-boot-starter', version: '0.0.6'
+compile group: 'com.github.zengfr.project', name: 'stepchain', version: '0.0.7'
+compile group: 'com.github.zengfr.project', name: 'stepchain-spring-boot-starter', version: '0.0.7'
 ``` 
-interface Pipeline ChainBuilder StepBuilder Step Chain  [javadoc api文档](https://oss.sonatype.org/service/local/repositories/releases/archive/com/github/zengfr/project/stepchain/0.0.6/stepchain-0.0.6-javadoc.jar/!/index.html)
+interface Pipeline ChainBuilder StepBuilder Step Chain  [javadoc api文档](https://oss.sonatype.org/service/local/repositories/releases/archive/com/github/zengfr/project/stepchain/0.0.7/stepchain-0.0.7-javadoc.jar/!/index.html)
 ![stepchain-uml-class](https://github.com/zengfr/stepchain/blob/master/stepchain/src/main/resources/zengfr-stepchain.png?raw=true)
 
 ```
